@@ -1,0 +1,4 @@
+{
+  "threshold": 0.319,
+  "embedding": "ONNXMiniLM_L6_V2"
+}

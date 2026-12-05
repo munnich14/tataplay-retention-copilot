@@ -1,0 +1,28 @@
+# secrets
+.env
+*.env
+
+# virtual environment
+.venv/
+venv/
+env/
+
+# python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# local run logs and charts (charts are not committed)
+outputs/logs/
+*.png
+*.jpg
+*.svg
+*.pdf
+
+# chroma / editor / OS noise
+chroma/
+.chroma/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
